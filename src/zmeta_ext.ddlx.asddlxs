@@ -1,0 +1,15 @@
+@Metadata.layer: #CORE
+annotate entity zcds_bas
+    with 
+{
+    
+    @UI.lineItem: [{ position: 10,label: 'Agency' }]
+    AgencyId;
+    @UI.lineItem: [{ position: 20, label: 'customer' }]
+    CustomerId; 
+    
+    
+    
+    
+    
+}

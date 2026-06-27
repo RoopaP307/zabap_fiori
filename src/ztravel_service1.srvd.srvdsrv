@@ -1,0 +1,4 @@
+@EndUserText.label: 'service request'
+define service Ztravel_service1 {
+  expose zcds_bas;
+}
