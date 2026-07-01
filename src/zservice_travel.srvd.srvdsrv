@@ -1,0 +1,5 @@
+@EndUserText.label: 'SERVICE FOR THE TRAVEL'
+define service ZSERVICE_TRAVEL {
+  expose zdmo_connection1;
+  expose zdmo_FLIGHT;
+}
